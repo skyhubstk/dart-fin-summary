@@ -18,7 +18,7 @@ DART API에서 재무제표를 가져와서 핵심 계정과목을 분석하고,
 ## 설치 방법
 https://git-scm.com/download/win에서 git 설치
 ```bash
-git clone https://github.com/너아이디/레포명.git
+git clone https://github.com/skyhubstk/dart-fin-summary.git
 cd dart-fin-summary
 python -m venv .venv
 .venv\Scripts\activate   # Windows

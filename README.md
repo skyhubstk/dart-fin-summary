@@ -23,5 +23,8 @@ cd dart-fin-summary
 python -m venv .venv
 .venv\Scripts\activate   # Windows
 pip install -r requirements.txt
->> .env파일에 API키 넣기
+<.env파일 작성하고 API 키 붙여넣기>
+ㄴ DART_API_KEY=your_api_key_here
+ㄴ OPENAI_API_KEY=your_api_key_here
+
 python main.py
